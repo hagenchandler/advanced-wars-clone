@@ -32,13 +32,11 @@ How to Compile and Run
 
 This project can be compiled using any standard C++ compiler (like g++ or clang).
 
-    Save the file: Ensure the core game logic is saved as game_data_structures.cpp.
+   Save the file: Ensure the core game logic is saved as game_data_structures.cpp.
 
-    Compile: Use the following command in your console:
+   Compile & Run: Use the following command in your console:
 
     g++ game_data_structures.cpp -o aw_engine -std=c++17
-
-    Run:
 
     ./aw_engine
 
@@ -67,8 +65,8 @@ Design Goals (Learning Objectives)
 
 This project was developed with the goal of mastering:
 
-    Algorithmic Pathfinding: Implementing BFS on a weighted grid.
+Algorithmic Pathfinding: Implementing BFS on a weighted grid.
 
-    Robust State Management: Handling turn transitions, income, and win conditions.
+Robust State Management: Handling turn transitions, income, and win conditions.
 
-    Modular C++ Code: Utilizing strong typing (enum class) and proper encapsulation (classes/structs).
+Modular C++ Code: Utilizing strong typing (enum class) and proper encapsulation (classes/structs).
