@@ -10,7 +10,7 @@ This engine utilizes several important C++ features and design patterns:
 
 Movement is not based on simple distance, but on terrain cost, a critical feature in Advance Wars.
 
-    The GridMap::getReachableTiles method implements a Breadth-First Search (BFS) algorithm to accurately calculate every tile a unit can reach within its moveRange, respecting different movement costs (e.g., Forests cost more, Mountains are impassable).
+The GridMap::getReachableTiles method implements a Breadth-First Search (BFS) algorithm to accurately calculate every tile a unit can reach within its moveRange, respecting different movement costs (e.g., Forests cost more, Mountains are impassable).
 
 2. Object-Oriented Design (OOP)
 
